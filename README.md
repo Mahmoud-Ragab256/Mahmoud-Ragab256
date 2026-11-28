@@ -109,16 +109,10 @@ One workflow I'm building connects sales orders to inventory reservations. When 
 ## 📊 GitHub Stats
 
 <div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Mahmoud-Ragab256&amp;show_icons=true&amp;theme=tokyonight&amp;include_all_commits=true&amp;count_private=true&amp;hide_border=true" alt="Mahmoud Ragab's GitHub stats" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mahmoud-Ragab256&amp;layout=compact&amp;langs_count=8&amp;theme=tokyonight&amp;hide_border=true" alt="Top languages across Mahmoud Ragab's GitHub repositories" />
-
-<br/>
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=Mahmoud-Ragab256&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
-
-[View my GitHub activity →](https://github.com/Mahmoud-Ragab256)
-
+  <img width="53%" src="./profile/stats.svg" alt="GitHub Stats" />
+  <img width="42%" src="./profile/top-langs.svg" alt="Top Languages" />
+  <br />
+  <img width="65%" src="./profile/streak.svg" alt="GitHub Streak" />
 </div>
 
 ---
